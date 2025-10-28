@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "domstack --watch",
+    "build": "domstack"
+
+  },
+  "dependencies": {
+    "@domstack/static": "^11.0.0-beta.0"
+  }
+}
